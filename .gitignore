@@ -1,0 +1,26 @@
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+gradle-*/
+
+# Local IDE & environment
+local.properties
+.idea/
+*.iml
+jbr/
+
+# Personal audio files
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.ogg
+*.flac
+
+# OS files
+.DS_Store
+Thumbs.db
