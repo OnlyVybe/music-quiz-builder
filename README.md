@@ -9,6 +9,11 @@
 
 > **Важно:** репозиторий и APK **не содержат музыки, названий песен или готовых сценариев**. Приложение запускается чистым — все треки, категории, подсказки, правила и аудиофайлы с устройства добавляет сам пользователь.
 
+## Скачать готовый APK
+
+- **Релиз v1.0:** [Releases v1.0](https://github.com/OnlyVybe/music-quiz-builder/releases/tag/v1.0)
+- **Прямая ссылка (`app-debug.apk`, 15,9 МБ):** [Скачать app-debug.apk](https://github.com/OnlyVybe/music-quiz-builder/releases/download/v1.0/app-debug.apk)
+
 ---
 
 ## Основные возможности
