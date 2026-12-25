@@ -9,6 +9,9 @@ gradle-*/
 
 # Local IDE & environment
 local.properties
+keystore.properties
+*.jks
+*.keystore
 .idea/
 *.iml
 jbr/

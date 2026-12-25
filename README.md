@@ -77,6 +77,19 @@ cd music-quiz-builder
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
+### Подписанная release-сборка (опционально)
+Если файла ключей нет, проект продолжает собираться без ошибок (unsigned release / debug). Для подписания release APK создайте локально `keystore.properties` в корне проекта (он добавлен в `.gitignore`):
+```properties
+storeFile=path/to/your-release.keystore
+storePassword=YOUR_STORE_PASSWORD
+keyAlias=YOUR_KEY_ALIAS
+keyPassword=YOUR_KEY_PASSWORD
+```
+Либо задайте переменные окружения `ANDROID_KEYSTORE_PATH`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD` (удобно для CI/CD). После этого выполните:
+```bash
+./gradlew assembleRelease
+```
+
 ---
 
 ## Как добавить свои треки, аудио и правила
