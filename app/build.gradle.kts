@@ -27,7 +27,7 @@ val releaseKeyPassword: String? =
 
 val hasReleaseSigning =
     releaseStoreFilePath != null &&
-        file(releaseStoreFilePath).exists() &&
+        rootProject.file(releaseStoreFilePath).exists() &&
         releaseStorePassword != null &&
         releaseKeyAlias != null &&
         releaseKeyPassword != null
@@ -40,14 +40,14 @@ android {
         applicationId = "com.onlyvybe.musicquiz"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     signingConfigs {
         if (hasReleaseSigning) {
             create("release") {
-                storeFile = file(releaseStoreFilePath!!)
+                storeFile = rootProject.file(releaseStoreFilePath!!)
                 storePassword = releaseStorePassword
                 keyAlias = releaseKeyAlias
                 keyPassword = releaseKeyPassword
